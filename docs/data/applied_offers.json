@@ -9656,9 +9656,34 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-01T12:23:00.416326+00:00"
+    },
+    "ac5524716867fade": {
+      "title": "🚀 STAGE PFE 2027 – DÉVELOPPEUR FRONTEND ANGULAR / TYPESCRIPT & IA",
+      "company": "FLOWS",
+      "url": "https://ma.linkedin.com/jobs/view/%F0%9F%9A%80-stage-pfe-2027-%E2%80%93-d%C3%A9veloppeur-frontend-angular-typescript-ia-at-flows-4497018677",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/%F0%9F%9A%80-stage-pfe-2027-%E2%80%93-d%C3%A9veloppeur-frontend-angular-typescript-ia-at-flows-4497018677",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 82,
+      "matched_skills": [
+        "IA",
+        "TypeScript",
+        "Angular",
+        "Frontend"
+      ],
+      "first_seen": "2026-12-01T18:18:44.372672+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-01T18:18:44.372672+00:00"
     }
   },
-  "last_updated": "2026-12-01T12:23:00.416326+00:00",
+  "last_updated": "2026-12-01T18:18:44.372672+00:00",
   "total_applied": 172,
   "total_simulated": 4
 }
