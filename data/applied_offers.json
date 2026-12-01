@@ -9527,9 +9527,31 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-11-30T21:13:40.505820+00:00"
+    },
+    "8a859de9afc3bd6c": {
+      "title": "AI engineer intern",
+      "company": "New Global Electronics",
+      "url": "https://ma.linkedin.com/jobs/view/ai-engineer-intern-at-new-global-electronics-4496702150",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/ai-engineer-intern-at-new-global-electronics-4496702150",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 58,
+      "matched_skills": [
+        "AI"
+      ],
+      "first_seen": "2026-12-01T06:22:56.605144+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-01T06:22:56.605144+00:00"
     }
   },
-  "last_updated": "2026-11-30T21:13:40.505820+00:00",
+  "last_updated": "2026-12-01T06:22:56.605144+00:00",
   "total_applied": 172,
   "total_simulated": 4
 }
