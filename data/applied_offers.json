@@ -10052,9 +10052,31 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-05T03:13:41.317106+00:00"
+    },
+    "dbe51ab3971c9f14": {
+      "title": "Consultant GenAI / AI (H/F)",
+      "company": "Devoteam",
+      "url": "https://ma.linkedin.com/jobs/view/consultant-genai-ai-h-f-at-devoteam-4498893470",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/consultant-genai-ai-h-f-at-devoteam-4498893470",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 58,
+      "matched_skills": [
+        "AI"
+      ],
+      "first_seen": "2026-12-05T12:15:23.900841+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-05T12:15:23.900841+00:00"
     }
   },
-  "last_updated": "2026-12-05T03:13:41.317106+00:00",
+  "last_updated": "2026-12-05T12:15:23.900841+00:00",
   "total_applied": 179,
   "total_simulated": 4
 }
