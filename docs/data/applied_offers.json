@@ -10101,9 +10101,34 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-06T00:28:49.508187+00:00"
+    },
+    "d75f622193bd14cb": {
+      "title": "Stage PFE SI",
+      "company": "CIH BANK",
+      "url": "https://ma.linkedin.com/jobs/view/stage-pfe-si-at-cih-bank-4492138915",
+      "source": "linkedin_guest",
+      "contact_email": "recrutement@cihbank.ma",
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/stage-pfe-si-at-cih-bank-4492138915",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 82,
+      "matched_skills": [
+        "Intelligence Artificielle",
+        "Data Science",
+        "DevOps",
+        "Cloud"
+      ],
+      "first_seen": "2026-12-06T03:14:36.008955+00:00",
+      "applied": true,
+      "applied_at": "2026-12-06T03:14:36.008955+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-06T03:14:36.008955+00:00"
     }
   },
-  "last_updated": "2026-12-06T00:28:49.508187+00:00",
-  "total_applied": 179,
+  "last_updated": "2026-12-06T03:14:36.008955+00:00",
+  "total_applied": 180,
   "total_simulated": 4
 }
