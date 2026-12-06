@@ -10074,9 +10074,36 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-05T12:15:23.900841+00:00"
+    },
+    "878e01cc8d5c5e48": {
+      "title": "Centrale Danone recrute 12 profils, dont 9 stagiaires PFE, à Casablanca et El Jadida",
+      "company": "Entreprise Maroc",
+      "url": "https://www.dreamjob.ma/emploi/centrale-danone-recrute-12-profils-dont-9-stagiaires-pfe-a-casablanca-et-el-jadida",
+      "source": "dreamjob",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 90,
+      "matched_skills": [
+        "Intelligence Artificielle",
+        "IA",
+        "LLM",
+        "RAG",
+        "Data Science",
+        "NLP"
+      ],
+      "first_seen": "2026-12-06T00:28:49.508187+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-06T00:28:49.508187+00:00"
     }
   },
-  "last_updated": "2026-12-05T12:15:23.900841+00:00",
+  "last_updated": "2026-12-06T00:28:49.508187+00:00",
   "total_applied": 179,
   "total_simulated": 4
 }
