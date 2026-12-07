@@ -10382,9 +10382,74 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-07T18:14:43.498839+00:00"
+    },
+    "ba87986ead7c9ffc": {
+      "title": "Full stack Developer & DevOps Engineer Intern",
+      "company": "Fortee",
+      "url": "https://ma.linkedin.com/jobs/view/full-stack-developer-devops-engineer-intern-at-fortee-4499414995",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/full-stack-developer-devops-engineer-intern-at-fortee-4499414995",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 66,
+      "matched_skills": [
+        "Full Stack",
+        "DevOps"
+      ],
+      "first_seen": "2026-12-07T21:12:39.619564+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-07T21:12:39.619564+00:00"
+    },
+    "e30a8527475e5225": {
+      "title": "Devops & Process Engineer intern",
+      "company": "Fortee",
+      "url": "https://ma.linkedin.com/jobs/view/devops-process-engineer-intern-at-fortee-4499415879",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/devops-process-engineer-intern-at-fortee-4499415879",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 58,
+      "matched_skills": [
+        "DevOps"
+      ],
+      "first_seen": "2026-12-07T21:12:40.387133+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-07T21:12:40.387133+00:00"
+    },
+    "32864a6151a4d78f": {
+      "title": "Application Software Engineer 1",
+      "company": "Oracle",
+      "url": "https://ma.linkedin.com/jobs/view/application-software-engineer-1-at-oracle-4496495477",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/application-software-engineer-1-at-oracle-4496495477",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 50,
+      "matched_skills": [],
+      "first_seen": "2026-12-07T21:12:41.166259+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-07T21:12:41.166259+00:00"
     }
   },
-  "last_updated": "2026-12-07T18:14:43.498839+00:00",
+  "last_updated": "2026-12-07T21:12:41.166259+00:00",
   "total_applied": 183,
   "total_simulated": 4
 }
