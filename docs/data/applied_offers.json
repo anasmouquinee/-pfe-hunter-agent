@@ -10447,9 +10447,31 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-07T21:12:41.166259+00:00"
+    },
+    "3bc5bbda469cdfb2": {
+      "title": "AD Reprocessing DevOps Engineer – Junior H/F",
+      "company": "Stellantis",
+      "url": "https://ma.linkedin.com/jobs/view/ad-reprocessing-devops-engineer-%E2%80%93-junior-h-f-at-stellantis-4328851017",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/ad-reprocessing-devops-engineer-%E2%80%93-junior-h-f-at-stellantis-4328851017",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 58,
+      "matched_skills": [
+        "DevOps"
+      ],
+      "first_seen": "2026-12-08T00:23:17.262722+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-08T00:23:17.262722+00:00"
     }
   },
-  "last_updated": "2026-12-07T21:12:41.166259+00:00",
+  "last_updated": "2026-12-08T00:23:17.262722+00:00",
   "total_applied": 183,
   "total_simulated": 4
 }
