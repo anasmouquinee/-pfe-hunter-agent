@@ -10582,9 +10582,31 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-08T12:16:27.332707+00:00"
+    },
+    "fb5e3d9a1b77bff7": {
+      "title": "Marketing Assistant intern (PFE)",
+      "company": "Gofty Solutions",
+      "url": "https://ma.linkedin.com/jobs/view/marketing-assistant-intern-pfe-at-gofty-solutions-4499892268",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/marketing-assistant-intern-pfe-at-gofty-solutions-4499892268",
+      "hr_name": "Soufiane R.",
+      "hr_linkedin_url": "https://ma.linkedin.com/in/soufianerq",
+      "is_remunerated": false,
+      "score": 58,
+      "matched_skills": [
+        "AI"
+      ],
+      "first_seen": "2026-12-08T18:15:43.098355+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-08T18:15:43.098355+00:00"
     }
   },
-  "last_updated": "2026-12-08T12:16:27.332707+00:00",
+  "last_updated": "2026-12-08T18:15:43.098355+00:00",
   "total_applied": 183,
   "total_simulated": 4
 }
