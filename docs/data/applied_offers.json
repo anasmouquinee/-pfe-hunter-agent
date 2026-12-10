@@ -10918,9 +10918,33 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-10T18:15:35.567492+00:00"
+    },
+    "0d820f0aa7440416": {
+      "title": "R&D Automotive Engineering Intern – Final Year Project (PFE)",
+      "company": "IAV Morocco",
+      "url": "https://ma.linkedin.com/jobs/view/r-d-automotive-engineering-intern-%E2%80%93-final-year-project-pfe-at-iav-morocco-4500828904",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/r-d-automotive-engineering-intern-%E2%80%93-final-year-project-pfe-at-iav-morocco-4500828904",
+      "hr_name": "Khaoula OUHBA",
+      "hr_linkedin_url": "https://ma.linkedin.com/in/khaoula-ouhba-26620a203",
+      "is_remunerated": false,
+      "score": 74,
+      "matched_skills": [
+        "AI",
+        "Machine Learning",
+        "Python"
+      ],
+      "first_seen": "2026-12-10T21:15:01.890444+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-10T21:15:01.890444+00:00"
     }
   },
-  "last_updated": "2026-12-10T18:15:35.567492+00:00",
+  "last_updated": "2026-12-10T21:15:01.890444+00:00",
   "total_applied": 190,
   "total_simulated": 4
 }
