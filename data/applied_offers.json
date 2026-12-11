@@ -10962,9 +10962,32 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-11T03:17:00.062366+00:00"
+    },
+    "0970cbcf5defb54c": {
+      "title": "Ingénieur DevOps Cloud",
+      "company": "Vision Business Consulting",
+      "url": "https://ma.linkedin.com/jobs/view/ing%C3%A9nieur-devops-cloud-at-vision-business-consulting-4501329860",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/ing%C3%A9nieur-devops-cloud-at-vision-business-consulting-4501329860",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 66,
+      "matched_skills": [
+        "DevOps",
+        "Cloud"
+      ],
+      "first_seen": "2026-12-11T12:17:35.118847+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-11T12:17:35.118847+00:00"
     }
   },
-  "last_updated": "2026-12-11T03:17:00.062366+00:00",
+  "last_updated": "2026-12-11T12:17:35.118847+00:00",
   "total_applied": 190,
   "total_simulated": 4
 }
