@@ -11047,9 +11047,31 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-11T15:15:11.673024+00:00"
+    },
+    "180ccf73dfd036a3": {
+      "title": "Intern / Apprentice / Trainee, Data and AI",
+      "company": "Schneider Electric",
+      "url": "https://ma.linkedin.com/jobs/view/intern-apprentice-trainee-data-and-ai-at-schneider-electric-4500181691",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/intern-apprentice-trainee-data-and-ai-at-schneider-electric-4500181691",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 58,
+      "matched_skills": [
+        "AI"
+      ],
+      "first_seen": "2026-12-11T18:16:15.795034+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-11T18:16:15.795034+00:00"
     }
   },
-  "last_updated": "2026-12-11T15:15:11.673024+00:00",
+  "last_updated": "2026-12-11T18:16:15.795034+00:00",
   "total_applied": 191,
   "total_simulated": 4
 }
