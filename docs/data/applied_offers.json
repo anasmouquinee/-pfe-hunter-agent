@@ -11113,9 +11113,31 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-12T03:27:45.264683+00:00"
+    },
+    "94da76bd22e181ed": {
+      "title": "Stagiaire Tax (Intern) – VVN Morocco – France",
+      "company": "Vialto",
+      "url": "https://ma.linkedin.com/jobs/view/stagiaire-tax-intern-%E2%80%93-vvn-morocco-%E2%80%93-france-at-vialto-4498172298",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/stagiaire-tax-intern-%E2%80%93-vvn-morocco-%E2%80%93-france-at-vialto-4498172298",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 58,
+      "matched_skills": [
+        "AI"
+      ],
+      "first_seen": "2026-12-12T06:20:49.244038+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-12T06:20:49.244038+00:00"
     }
   },
-  "last_updated": "2026-12-12T03:27:45.264683+00:00",
+  "last_updated": "2026-12-12T06:20:49.244038+00:00",
   "total_applied": 192,
   "total_simulated": 4
 }
