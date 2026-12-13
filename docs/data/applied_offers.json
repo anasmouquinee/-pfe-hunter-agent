@@ -11221,9 +11221,31 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-13T12:17:45.864650+00:00"
+    },
+    "555b7b5914f22d01": {
+      "title": "Internship - Mobile Automation Testing (M/F)",
+      "company": "IDEMIA Public Security",
+      "url": "https://ma.linkedin.com/jobs/view/internship-mobile-automation-testing-m-f-at-idemia-public-security-4499281703",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/internship-mobile-automation-testing-m-f-at-idemia-public-security-4499281703",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 58,
+      "matched_skills": [
+        "CI/CD"
+      ],
+      "first_seen": "2026-12-13T15:13:48.711328+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-13T15:13:48.711328+00:00"
     }
   },
-  "last_updated": "2026-12-13T12:17:45.864650+00:00",
+  "last_updated": "2026-12-13T15:13:48.711328+00:00",
   "total_applied": 194,
   "total_simulated": 4
 }
