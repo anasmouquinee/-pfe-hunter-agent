@@ -11407,9 +11407,51 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-15T12:19:32.193174+00:00"
+    },
+    "199ce9595fd256e3": {
+      "title": "Offre de stage : Chargé(e) de Développement des Partenariats Pathcard (H/F)",
+      "company": "National Institute of Innovation and Advanced Technology",
+      "url": "https://ma.linkedin.com/jobs/view/offre-de-stage-charg%C3%A9-e-de-d%C3%A9veloppement-des-partenariats-pathcard-h-f-at-national-institute-of-innovation-and-advanced-technology-4502655590",
+      "source": "linkedin_guest",
+      "contact_email": "contact@moroccolabs.com",
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/offre-de-stage-charg%C3%A9-e-de-d%C3%A9veloppement-des-partenariats-pathcard-h-f-at-national-institute-of-innovation-and-advanced-technology-4502655590",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": true,
+      "score": 68,
+      "matched_skills": [
+        "Intelligence Artificielle"
+      ],
+      "first_seen": "2026-12-15T15:16:19.009418+00:00",
+      "applied": true,
+      "applied_at": "2026-12-15T15:16:19.009418+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-15T15:16:19.009418+00:00"
+    },
+    "1c59d703dd806748": {
+      "title": "Stagiaire / Alternant Informatique",
+      "company": "Colas",
+      "url": "https://ma.talent.com/view?id=649942677378238978",
+      "source": "talent",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": false,
+      "score": 50,
+      "matched_skills": [],
+      "first_seen": "2026-12-15T15:16:22.380398+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-15T15:16:22.380398+00:00"
     }
   },
-  "last_updated": "2026-12-15T12:19:32.193174+00:00",
-  "total_applied": 194,
+  "last_updated": "2026-12-15T15:16:22.380398+00:00",
+  "total_applied": 195,
   "total_simulated": 4
 }
