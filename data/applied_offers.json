@@ -11865,9 +11865,74 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2026-12-21T18:15:04.054321+00:00"
+    },
+    "084bfe94bb2a37fd": {
+      "title": "NexoTek recrute 4 stagiaires PFE en marketing digital et en business development IT à Rabat et Casablanca",
+      "company": "NexoTek",
+      "url": "https://joblia.ma/offres-emploi/nexotek-recrute-4-stagiaires-pfe-en-marketing-digital-et-en-business-development-it-a-rabat-et-casablanca",
+      "source": "joblia",
+      "contact_email": "pfe_2027@nexotek.ma",
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": true,
+      "score": 76,
+      "matched_skills": [
+        "Intelligence Artificielle",
+        "IA"
+      ],
+      "first_seen": "2026-12-21T21:12:58.056921+00:00",
+      "applied": true,
+      "applied_at": "2026-12-21T21:12:58.056921+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-21T21:12:58.056921+00:00"
+    },
+    "3df1024ee6af5c3e": {
+      "title": "AVL Maroc recrute des ingénieurs en cybersécurité embarquée, C++, batterie, hydrogène, tests HIL et électronique",
+      "company": "AVL Maroc",
+      "url": "https://joblia.ma/offres-emploi/avl-maroc-recrute-des-ingenieurs-en-cybersecurite-embarquee-c-batterie-hydrogene-tests-hil-et-electronique",
+      "source": "joblia",
+      "contact_email": null,
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": true,
+      "score": 68,
+      "matched_skills": [
+        "Python"
+      ],
+      "first_seen": "2026-12-21T21:13:03.481076+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-21T21:13:03.481076+00:00"
+    },
+    "eed330aaefe41a1d": {
+      "title": "Stage pré-embauche non rémunéré — Tests d’applications web et mobiles / Expérience utilisateur (H/F)",
+      "company": "Agilteem",
+      "url": "https://ma.linkedin.com/jobs/view/stage-pr%C3%A9-embauche-non-r%C3%A9mun%C3%A9r%C3%A9-%E2%80%94-tests-d%E2%80%99applications-web-et-mobiles-exp%C3%A9rience-utilisateur-h-f-at-agilteem-4504886218",
+      "source": "linkedin_guest",
+      "contact_email": null,
+      "linkedin_url": "https://ma.linkedin.com/jobs/view/stage-pr%C3%A9-embauche-non-r%C3%A9mun%C3%A9r%C3%A9-%E2%80%94-tests-d%E2%80%99applications-web-et-mobiles-exp%C3%A9rience-utilisateur-h-f-at-agilteem-4504886218",
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": true,
+      "score": 60,
+      "matched_skills": [],
+      "first_seen": "2026-12-21T21:13:04.646854+00:00",
+      "applied": false,
+      "applied_at": null,
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2026-12-21T21:13:04.646854+00:00"
     }
   },
-  "last_updated": "2026-12-21T18:15:04.054321+00:00",
-  "total_applied": 201,
+  "last_updated": "2026-12-21T21:13:04.646854+00:00",
+  "total_applied": 202,
   "total_simulated": 4
 }
