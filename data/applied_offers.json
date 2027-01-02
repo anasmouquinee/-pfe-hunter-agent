@@ -12874,9 +12874,36 @@
       "simulated_at": null,
       "notified": true,
       "notified_at": "2027-01-02T06:22:37.978381+00:00"
+    },
+    "e35e7dd7174b5d8f": {
+      "title": "Digitalia Solutions recrute 5 stagiaires PFE 2027 à Casablanca : IA et data, Business Analyst, UI/UX, QA et React Native",
+      "company": "Digitalia Solutions",
+      "url": "https://joblia.ma/offres-emploi/digitalia-solutions-recrute-5-stagiaires-pfe-2027-a-casablanca-ia-et-data-business-analyst-ui-ux-qa-et-react-native",
+      "source": "joblia",
+      "contact_email": "rh@digitalia.solutions",
+      "linkedin_url": null,
+      "hr_name": null,
+      "hr_linkedin_url": null,
+      "is_remunerated": true,
+      "score": 100,
+      "matched_skills": [
+        "Intelligence Artificielle",
+        "IA",
+        "AI",
+        "Python",
+        "JavaScript",
+        "React"
+      ],
+      "first_seen": "2027-01-02T15:13:12.308531+00:00",
+      "applied": true,
+      "applied_at": "2027-01-02T15:13:12.308531+00:00",
+      "simulated": false,
+      "simulated_at": null,
+      "notified": true,
+      "notified_at": "2027-01-02T15:13:12.308531+00:00"
     }
   },
-  "last_updated": "2027-01-02T06:22:37.978381+00:00",
-  "total_applied": 218,
+  "last_updated": "2027-01-02T15:13:12.308531+00:00",
+  "total_applied": 219,
   "total_simulated": 4
 }
